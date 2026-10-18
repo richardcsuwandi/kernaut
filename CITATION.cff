@@ -19,5 +19,8 @@ preferred-citation:
     - family-names: Murphy
       given-names: Kevin
   year: 2026
-  url: "https://www.alphaxiv.org/abs/2610.kernel-autoresearch"
+  url: "https://arxiv.org/abs/2610.10394"
+  identifiers:
+    - type: other
+      value: "arXiv:2610.10394"
   notes: "Preprint."

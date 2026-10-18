@@ -56,8 +56,8 @@ The [contribution guide](contributing.md) specifies the requirements for new tas
 
 ## Research publication
 
-**[Kernel Autoresearch for Open-Ended Model Discovery](https://www.alphaxiv.org/abs/2610.kernel-autoresearch)**  
+**[Kernel Autoresearch for Open-Ended Model Discovery](https://arxiv.org/abs/2610.10394)**  
 Richard Cornelius Suwandi, Feng Yin, and Kevin Murphy.
 
-Read the [paper](https://www.alphaxiv.org/abs/2610.kernel-autoresearch), see the [project citation](https://github.com/richardcsuwandi/kernaut#citation),
+Read the [paper](https://arxiv.org/abs/2610.10394), see the [project citation](https://github.com/richardcsuwandi/kernaut#citation),
 [related references](references.md), and [verification guarantees](verification.md).
